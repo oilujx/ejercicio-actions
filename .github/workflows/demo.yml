@@ -30,7 +30,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: dist-files
-          # path: |
+          path: dist
           #   dist
           #   package.json
   deploy:
@@ -43,7 +43,7 @@ jobs:
           name: dist-files
       - name: Mostrar contenido
         run: ls
-        
+
 
       - name: Deploy
         run: echo "Deploying..."
